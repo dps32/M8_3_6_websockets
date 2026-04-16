@@ -1,0 +1,14 @@
+{
+  "name": "m8-websocket-server",
+  "version": "1.0.0",
+  "description": "Servidor WebSocket per exercici libGDX",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "express": "^4.21.2",
+    "uuid": "^11.1.0",
+    "ws": "^8.18.0"
+  }
+}
